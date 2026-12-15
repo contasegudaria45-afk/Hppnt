@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Nation 7</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8fafc;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(226, 232, 240, 0.8);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+        .glass-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 24px -8px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+<body class="text-slate-800">
+
+    <!-- Menu Clean -->
+    <nav class="fixed top-0 w-full z-50 bg-white/70 backdrop-blur-md border-b border-slate-200">
+        <div class="max-w-5xl mx-auto px-6 h-16 flex items-center justify-between">
+            <div class="flex items-center gap-2">
+                <div class="w-8 h-8 bg-indigo-600 rounded-lg flex items-center justify-center text-white font-bold">7</div>
+                <span class="text-xl font-bold tracking-tight text-slate-900">Happy Nation <span class="text-indigo-600">7</span></span>
+            </div>
+            <div class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-600">
+                <a href="#" class="hover:text-indigo-600 transition-colors">Início</a>
+                <a href="#" class="hover:text-indigo-600 transition-colors">Serviços</a>
+                <a href="#" class="hover:text-indigo-600 transition-colors">Sobre</a>
+                <a href="#" class="bg-indigo-600 text-white px-4 py-2 rounded-full hover:bg-indigo-700 transition-all">Contato</a>
+            </div>
+            <button class="md:hidden text-slate-600" id="menuToggle">
+                <i data-lucide="menu"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="pt-32 pb-12 px-6 text-center">
+        <h1 class="text-4xl md:text-5xl font-bold text-slate-900 mb-4">Bem-vindo ao Happy Nation 7</h1>
+        <p class="text-slate-500 max-w-2xl mx-auto text-lg">Selecione o serviço desejado abaixo para entrar em contato imediato com nossa equipe especializada.</p>
+    </header>
+
+    <!-- Grid de Tabelas/Cards -->
+    <main class="max-w-5xl mx-auto px-6 pb-24">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            
+            <!-- Tabela 1 -->
+            <div class="glass-card p-6 rounded-2xl flex flex-col justify-between">
+                <div class="flex items-start justify-between mb-8">
+                    <div>
+                        <h3 class="text-2xl font-bold text-slate-900 mb-1">Laranja 🍊</h3>
+                        <p class="text-slate-500 text-sm">Atendimento prioritário para consultoria.</p>
+                    </div>
+                    <div class="p-3 bg-orange-100 text-orange-600 rounded-xl">
+                        <i data-lucide="citrus"></i>
+                    </div>
+                </div>
+                <a href="https://wa.me/5573991364991" target="_blank" class="w-full py-4 bg-slate-900 text-white rounded-xl font-semibold flex items-center justify-center gap-2 hover:bg-slate-800 transition-all">
+                    <i data-lucide="message-circle" class="w-5 h-5"></i>
+                    Falar com Especialista
+                </a>
+            </div>
+
+            <!-- Tabela 2 -->
+            <div class="glass-card p-6 rounded-2xl flex flex-col justify-between">
+                <div class="flex items-start justify-between mb-8">
+                    <div>
+                        <h3 class="text-2xl font-bold text-slate-900 mb-1">Nota Falsa 💵</h3>
+                        <p class="text-slate-500 text-sm">Suporte técnico e validações.</p>
+                    </div>
+                    <div class="p-3 bg-green-100 text-green-600 rounded-xl">
+                        <i data-lucide="banknote"></i>
+                    </div>
+                </div>
+                <a href="https://wa.me/5573982027566" target="_blank" class="w-full py-4 bg-slate-900 text-white rounded-xl font-semibold flex items-center justify-center gap-2 hover:bg-slate-800 transition-all">
+                    <i data-lucide="message-circle" class="w-5 h-5"></i>
+                    Falar com Especialista
+                </a>
+            </div>
+
+            <!-- Tabela 3 -->
+            <div class="glass-card p-6 rounded-2xl flex flex-col justify-between">
+                <div class="flex items-start justify-between mb-8">
+                    <div>
+                        <h3 class="text-2xl font-bold text-slate-900 mb-1">Cassino 🎡</h3>
+                        <p class="text-slate-500 text-sm">Gestão de banca e estratégias.</p>
+                    </div>
+                    <div class="p-3 bg-purple-100 text-purple-600 rounded-xl">
+                        <i data-lucide="dices"></i>
+                    </div>
+                </div>
+                <a href="https://wa.me/5573982027566" target="_blank" class="w-full py-4 bg-slate-900 text-white rounded-xl font-semibold flex items-center justify-center gap-2 hover:bg-slate-800 transition-all">
+                    <i data-lucide="message-circle" class="w-5 h-5"></i>
+                    Falar com Especialista
+                </a>
+            </div>
+
+            <!-- Tabela 4 -->
+            <div class="glass-card p-6 rounded-2xl flex flex-col justify-between">
+                <div class="flex items-start justify-between mb-8">
+                    <div>
+                        <h3 class="text-2xl font-bold text-slate-900 mb-1">Estornamento 7️⃣</h3>
+                        <p class="text-slate-500 text-sm">Recuperação de valores e disputas.</p>
+                    </div>
+                    <div class="p-3 bg-blue-100 text-blue-600 rounded-xl">
+                        <i data-lucide="refresh-ccw"></i>
+                    </div>
+                </div>
+                <a href="https://wa.me/5573991364991" target="_blank" class="w-full py-4 bg-slate-900 text-white rounded-xl font-semibold flex items-center justify-center gap-2 hover:bg-slate-800 transition-all">
+                    <i data-lucide="message-circle" class="w-5 h-5"></i>
+                    Falar com Especialista
+                </a>
+            </div>
+
+        </div>
+    </main>
+
+    <footer class="py-12 text-center text-slate-400 text-sm border-t border-slate-200">
+        <p>&copy; 2026 Happy Nation 7. Todos os direitos reservados.</p>
+    </footer>
+
+    <script>
+        // Inicializa ícones do Lucide
+        lucide.createIcons();
+
+        // Lógica simples para menu mobile
+        const menuToggle = document.getElementById('menuToggle');
+        menuToggle.addEventListener('click', () => {
+            alert('Menu mobile clicado. Implemente a navegação lateral aqui.');
+        });
+    </script>
+</body>
+</html>
